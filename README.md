@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build software for school teams. I turn service logs into dashboards. I work across the stack, from database schemas and REST APIs to the screens people use every day. My projects cover school operations, service monitoring and shared expenses. Right now: exploring cloud deployment with Docker and AWS.">
+  <img src="assets/about.svg" width="100%" alt="I build school management software and service dashboards. Currently exploring cloud deployment with Docker and AWS.">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+  <img src="assets/header-work.svg" width="100%" alt="Selected projects">
 </p>
 
 <p align="center">

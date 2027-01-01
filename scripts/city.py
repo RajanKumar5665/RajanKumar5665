@@ -125,7 +125,7 @@ def render(d):
     cells.sort(key=lambda e: (e[0] + e[1], e[0]))
 
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
-         '<defs><radialGradient id="sky" cx="35%" cy="25%" r="95%"><stop offset="0" stop-color="#1a1f48"/><stop offset=".55" stop-color="#0a0b1f"/><stop offset="1" stop-color="#03030a"/></radialGradient>'
+         '<defs><radialGradient id="sky" cx="35%" cy="25%" r="95%"><stop offset="0" stop-color="#302253"/><stop offset=".55" stop-color="#10132c"/><stop offset="1" stop-color="#080d20"/></radialGradient>'
          '<linearGradient id="shoot" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>'
          f'<radialGradient id="halo"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".55"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient></defs>',
          f'<rect width="{W}" height="{H}" rx="18" fill="url(#sky)"/>']
@@ -151,7 +151,7 @@ def render(d):
     for c, r, cnt, date in cells:
         h = 2.0 if cnt == 0 else 7 + (HMAX - 7) * (cnt / mx) ** .6
         lift = 9 if cnt == 0 else 26
-        hue = (110 - c / max(n - 1, 1) * 260) % 360
+        hue = (167 + c / max(n - 1, 1) * 211) % 360
         lt = 16 if cnt == 0 else 40 + 6 * level(cnt)
 
         def faces(hh):
@@ -190,9 +190,9 @@ def render(d):
         o.append(appear(inner, b + 1.4, 8))
 
     # headline
-    o.append(f'<text x="44" y="56" {MONO} font-size="15" fill="{ACCENT}">~/year-in-code</text>')
+    o.append(f'<text x="44" y="56" {MONO} font-size="21" fill="{ACCENT}">My year in code</text>')
     o.append(countup(44, 108, d["total"], .4, 46, "#ffffff"))
-    o.append(appear(f'<text x="44" y="136" {FONT} font-size="17" fill="#a9adc6">contributions in the last 12 months · {d["active"]} active days</text>', 1.2, 6))
+    o.append(appear(f'<text x="44" y="136" {FONT} font-size="17" fill="#d2d6ef">contributions in the last 12 months · {d["active"]} active days</text>', 1.2, 6))
 
     # stat tiles
     tiles = [("commits", d["commits"], "12 months"), ("pull requests", d["prs"], "12 months"),
@@ -203,10 +203,10 @@ def render(d):
         x, y = x0 + (i % 2) * (tw + gap), y0 + (i // 2) * (th + gap)
         b = 1.0 + i * .15
         inner = (f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>'
-                 f'<text x="{x + 14}" y="{y + 24}" {FONT} font-size="13" fill="#a9adc6">{label}</text>'
-                 f'<text x="{x + 14}" y="{y + 74}" {MONO} font-size="10.5" fill="#6d7190">{sub}</text>')
+                 f'<text x="{x + 14}" y="{y + 24}" {FONT} font-size="16" fill="#d2d6ef">{label}</text>'
+                 f'<text x="{x + 14}" y="{y + 74}" {MONO} font-size="12" fill="#b4bad5">{sub}</text>')
         o.append(appear(inner, b))
-        o.append(countup(x + 14, y + 57, val, b + .3, 28, ACCENT if i < 2 else "#ffffff"))
+        o.append(countup(x + 14, y + 57, val, b + .3, 32, ACCENT if i < 2 else "#ffffff"))
 
     # languages: donut that draws itself, then turns slowly
     total = sum(v[0] for _, v in d["langs"]) or 1
@@ -216,7 +216,7 @@ def render(d):
     cx, cy, R = 930, 560, 56
     circ = 2 * math.pi * R
     o.append(appear(f'<text x="{x0}" y="{cy - 88}" {FONT} font-size="15" font-weight="700" fill="#ffffff">Top languages</text>'
-                    f'<text x="{x0 + 296}" y="{cy - 88}" {MONO} font-size="10.5" fill="#6d7190" text-anchor="end">by code size</text>', 2.0, 6))
+                    f'<text x="{x0 + 296}" y="{cy - 88}" {MONO} font-size="12" fill="#b4bad5" text-anchor="end">by code size</text>', 2.0, 6))
     seg, acc = [], 0.0
     for i, (nm, size, color) in enumerate(parts):
         ln = size / total * circ
@@ -227,13 +227,13 @@ def render(d):
         ly = cy - 62 + i * 24
         o.append(appear(f'<circle cx="{x0 + 132}" cy="{ly - 4}" r="5" fill="{color}"/>'
                         f'<text x="{x0 + 144}" y="{ly}" {FONT} font-size="13.5" fill="#e8e8ef">{nm}</text>'
-                        f'<text x="{x0 + 296}" y="{ly}" {MONO} font-size="12.5" fill="#a9adc6" text-anchor="end">{size / total * 100:.1f}%</text>', b, 4))
+                        f'<text x="{x0 + 296}" y="{ly}" {MONO} font-size="12.5" fill="#d2d6ef" text-anchor="end">{size / total * 100:.1f}%</text>', b, 4))
     o.append(f'<g transform="rotate(-90 {cx} {cy})"><g>{"".join(seg)}'
              f'<animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="40s" begin="3.5s" repeatCount="indefinite"/></g></g>')
     o.append(f'<text x="{cx}" y="{cy + 6}" {FONT} font-size="17" font-weight="800" fill="#fff" text-anchor="middle">{len(d["langs"])}</text>'
-             f'<text x="{cx}" y="{cy + 22}" {FONT} font-size="10" fill="#a9adc6" text-anchor="middle">languages</text>')
+             f'<text x="{cx}" y="{cy + 22}" {FONT} font-size="10" fill="#d2d6ef" text-anchor="middle">languages</text>')
 
-    o.append(f'<text x="44" y="{H - 28}" {MONO} font-size="11" fill="#6d7190">one building per day · taller = more contributions · updated {dt.date.today():%d %b %Y}</text>')
+    o.append(f'<text x="44" y="{H - 28}" {MONO} font-size="11" fill="#b4bad5">Each tower represents a day. Taller towers mean more contributions. · updated {dt.date.today():%d %b %Y}</text>')
     o.append("</svg>")
     return "".join(o)
 
