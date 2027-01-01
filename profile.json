@@ -1,0 +1,62 @@
+{
+  "username": "RajanKumar5665",
+  "name": "Rajan Mandal",
+  "accent": "#60f5ce",
+  "roles": [
+    "Full-stack developer",
+    "React",
+    "Node.js",
+    "PostgreSQL"
+  ],
+  "chips": [
+    "@RajanKumar5665",
+    "New Delhi, India"
+  ],
+  "headlines": [
+    "I build software for school teams.",
+    "I turn service logs into dashboards."
+  ],
+  "about": "I work across the stack, from database schemas and REST APIs to the screens people use every day. My projects cover school operations, service monitoring and shared expenses.",
+  "now": "exploring cloud deployment with Docker and AWS.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Rajan Mandal",
+      "url": "https://www.linkedin.com/in/rajan-mandal-860327275/"
+    },
+    {
+      "kind": "website",
+      "label": "Email me",
+      "handle": "rk4009023@gmail.com",
+      "url": "mailto:rk4009023@gmail.com"
+    }
+  ],
+  "work_subtitle": "Education & service operations",
+  "projects": [
+    {
+      "repo": "Northstar",
+      "url": "https://github.com/RajanKumar5665/coaching-school-management",
+      "description": "Manage schools and coaching centres with separate portals for each team.",
+      "language": "Multi-tenant SaaS",
+      "language_color": "#60f5ce"
+    },
+    {
+      "repo": "Relay",
+      "url": "https://github.com/RajanKumar5665/id8nxt-service-dashboard",
+      "description": "Check error rates and peak latency across eight services and four regions.",
+      "language": "Operations dashboard",
+      "language_color": "#61cfff"
+    }
+  ],
+  "tools": [
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "MongoDB",
+    "Docker",
+    "AWS"
+  ]
+}
