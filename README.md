@@ -1,28 +1,16 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Rajan Mandal. Full-stack developer / React / Node.js / PostgreSQL.">
-</p>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Rajan Mandal, full-stack developer. I build web apps and APIs for schools and service teams using React, Node.js and PostgreSQL."></picture>
 
-<p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build school management software and service dashboards. Currently exploring cloud deployment with Docker and AWS.">
-</p>
+[LinkedIn](https://www.linkedin.com/in/rajan-mandal-860327275/) · [Email](mailto:rk4009023@gmail.com) · New Delhi, India
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rajan-mandal-860327275/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn Rajan Mandal"></a>
-  <a href="mailto:rk4009023@gmail.com"><img src="assets/link-2.svg" width="48%" alt="Email me rk4009023@gmail.com"></a>
-</p>
+### Selected projects
 
-<p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Selected projects">
-</p>
+<a href="https://github.com/RajanKumar5665/coaching-school-management"><picture><source media="(max-width: 600px)" srcset="assets/project-1-mobile.svg"><img src="assets/project-1.svg" width="100%" alt="Northstar — School and coaching management with role-based portals"></picture></a>
 
-<p align="center">
-  <a href="https://github.com/RajanKumar5665/coaching-school-management"><img src="assets/project-1.svg" width="49%" alt="Northstar: Manage schools and coaching centres with separate portals for each team."></a>
-  <a href="https://github.com/RajanKumar5665/id8nxt-service-dashboard"><img src="assets/project-2.svg" width="49%" alt="Relay: Check error rates and peak latency across eight services and four regions."></a>
-</p>
+<a href="https://github.com/RajanKumar5665/id8nxt-service-dashboard"><picture><source media="(max-width: 600px)" srcset="assets/project-2-mobile.svg"><img src="assets/project-2.svg" width="100%" alt="Relay — Error and latency monitoring across eight services in four regions"></picture></a>
 
-<p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: JavaScript, React, Node.js, Express, PostgreSQL, MongoDB, Docker, AWS">
-</p>
+### Tech stack
+
+`JavaScript` `React` `Node.js` `Express` `PostgreSQL` `MongoDB` `Docker` `AWS`
 
 <p align="center">
   <img src="profile/city-3d.svg" width="100%" alt="RajanKumar5665's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
