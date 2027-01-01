@@ -1,6 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Rajan Mandal, full-stack developer. I build web apps and APIs for schools and service teams using React, Node.js and PostgreSQL."></picture>
 
-[LinkedIn](https://www.linkedin.com/in/rajan-mandal-860327275/) · [Email](mailto:rk4009023@gmail.com) · New Delhi, India
+<p align="center">
+<a href="https://www.linkedin.com/in/rajan-mandal-860327275/"><picture><source media="(max-width: 600px)" srcset="assets/linkedin-small.svg"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn"></picture></a>
+<a href="mailto:rk4009023@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/email-small.svg"><img src="assets/email.svg" width="32%" alt="Email Rajan at rk4009023@gmail.com"></picture></a>
+<a href="https://instagram.com/rajankumar9222"><picture><source media="(max-width: 600px)" srcset="assets/instagram-small.svg"><img src="assets/instagram.svg" width="32%" alt="Instagram"></picture></a>
+</p>
+
+<p align="center"><sub>New Delhi, India</sub></p>
 
 ### Selected projects
 
